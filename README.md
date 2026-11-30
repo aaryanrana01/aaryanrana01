@@ -21,7 +21,6 @@
 <!-- ===================== ABOUT ===================== -->
 ## 🧑‍💻 About Me
 
-- 🎓 Final-year **B.Tech CSE** student at **UPES, Dehradun** (2023 – 2027)
 - 🔬 Former **Research Intern at IIT Roorkee** — vision-based UAV localization using satellite imagery
 - 💻 Full stack developer who enjoys shipping **end-to-end, deployed** products
 - 🤖 Exploring **Generative AI, RAG pipelines, agentic systems** and **computer vision**
