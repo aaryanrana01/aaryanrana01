@@ -135,14 +135,10 @@
 <p align="center"><sub>⏳ Live demos run on Render's free tier — the first load can take ~30 seconds to wake up.</sub></p>
 
 <!-- ===================== STATS ===================== -->
-## 📊 GitHub & LeetCode Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=aaryanrana01&theme=tokyonight&hide_border=true&ring=A374FF&fire=A374FF&currStreakLabel=A374FF" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/_aaryanrana01_?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=10" alt="LeetCode Stats" />
 </p>
 
 <p align="center">
