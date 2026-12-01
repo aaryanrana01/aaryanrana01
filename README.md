@@ -19,13 +19,13 @@
 </p>
 
 <!-- ===================== ABOUT ===================== -->
-## 🧑‍💻 About Me
+## About Me
 
-- 🔬 Former **Research Intern at IIT Roorkee** — vision-based UAV localization using satellite imagery
-- 💻 Full stack developer who enjoys shipping **end-to-end, deployed** products
-- 🤖 Exploring **Generative AI, RAG pipelines, agentic systems** and **computer vision**
-- 🧠 Currently sharpening **DSA** for placements
-- 🤝 Always happy to collaborate on open-source, dev or AI projects
+-  Former **Research Intern at IIT Roorkee** — vision-based UAV localization using satellite imagery
+-  Full stack developer who enjoys shipping **end-to-end, deployed** products
+-  Exploring **Generative AI, RAG pipelines, agentic systems** and **computer vision**
+-  Currently sharpening **DSA** for placements
+-  Always happy to collaborate on open-source, dev or AI projects
 
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
@@ -55,7 +55,7 @@
 </p>
 
 <!-- ===================== PROJECTS ===================== -->
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -145,7 +145,7 @@
 </p>
 
 <!-- ===================== CONNECT ===================== -->
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
   <a href="https://aaryanrana01.github.io" target="_blank"><img src="https://img.shields.io/badge/Visit_my_Portfolio-7F00FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
